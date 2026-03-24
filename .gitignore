@@ -1,0 +1,8 @@
+*.log
+node_modules/
+dist/
+/news/*
+/products/*
+__pycache__/
+.venv/
+.env

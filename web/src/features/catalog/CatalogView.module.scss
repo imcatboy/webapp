@@ -1,0 +1,242 @@
+.section {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.header {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.filters {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 10px;
+}
+
+@media (min-width: 520px) {
+  .filters {
+    grid-template-columns: minmax(140px, 220px) minmax(0, 1fr);
+  }
+}
+
+.search {
+  width: 100%;
+  padding: 8px;
+}
+
+.categoryWrap {
+  position: relative;
+  z-index: 5;
+}
+
+.categoryTrigger {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 8px 10px;
+  border: 1px solid var(--tg-hint-color);
+  min-height: 40px;
+  min-width: 0;
+  cursor: pointer;
+  text-align: left;
+  background: var(--tg-bg-color);
+  color: var(--tg-text-color);
+}
+
+.categoryTrigger:hover {
+  background: var(--tg-secondary-bg-color);
+}
+
+.categoryTriggerLabel {
+  flex: 1;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.categoryTriggerChevron {
+  flex-shrink: 0;
+  font-size: 0.75rem;
+  opacity: 0.8;
+}
+
+.popover {
+  position: absolute;
+  top: calc(100% + 4px);
+  left: 0;
+  right: 0;
+  z-index: 30;
+  max-height: min(60vh, 360px);
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  border: 1px solid var(--tg-hint-color);
+  background: var(--tg-bg-color);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.18);
+  overflow: hidden;
+}
+
+.popoverBack {
+  flex-shrink: 0;
+  padding: 12px 14px;
+  border: none;
+  background: var(--tg-secondary-bg-color);
+  color: var(--tg-text-color);
+  text-align: left;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 48px;
+}
+
+.popoverBack svg {
+  width: 20px;
+  height: 20px;
+}
+
+.popoverBack:hover {
+  background: var(--tg-secondary-bg-color);
+}
+
+.arrowIcon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 20px;
+  height: 20px;
+}
+
+.popoverList {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  overflow: auto;
+  flex: 1;
+  min-height: 0;
+}
+
+.popoverRow {
+  display: flex;
+  align-items: stretch;
+  border-bottom: 1px solid var(--tg-hint-color);
+}
+
+.popoverList > li:last-child .popoverRow {
+  border-bottom: none;
+}
+
+.popoverItemSelect {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  align-items: center;
+  padding: 12px 14px;
+  border: none;
+  background: transparent;
+  color: var(--tg-text-color);
+  text-align: left;
+  cursor: pointer;
+  min-height: 48px;
+}
+
+.popoverItemSelect:hover {
+  background: var(--tg-secondary-bg-color);
+}
+
+.popoverItemSelectText {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.popoverItemDrill {
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  min-height: 48px;
+  padding: 0;
+  border: none;
+  border-left: 1px solid var(--tg-hint-color);
+  background: transparent;
+  color: var(--tg-text-color);
+  cursor: pointer;
+}
+
+.popoverItemDrill:hover {
+  background: var(--tg-secondary-bg-color);
+}
+
+.popoverItem {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 12px 14px;
+  border: none;
+  border-bottom: 1px solid var(--tg-hint-color);
+  background: transparent;
+  color: var(--tg-text-color);
+  text-align: left;
+  cursor: pointer;
+  min-height: 48px;
+}
+
+.popoverList > li:last-child .popoverItem {
+  border-bottom: none;
+}
+
+.popoverItem:hover {
+  background: var(--tg-secondary-bg-color);
+}
+
+.popoverItemNext {
+  opacity: 0.45;
+  font-size: 1.25rem;
+  line-height: 1;
+}
+
+.gridWrap {
+  position: relative;
+  min-height: 120px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 220px), 1fr));
+  gap: 12px;
+}
+
+.skeletonGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 220px), 1fr));
+  gap: 12px;
+}
+
+.skeletonCard {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 12px;
+  border: 1px solid var(--tg-hint-color);
+  min-height: 200px;
+}
+
+.empty {
+  padding: 16px;
+  border: 1px dashed var(--tg-hint-color);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  text-align: center;
+}

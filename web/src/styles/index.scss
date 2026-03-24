@@ -1,0 +1,72 @@
+:root {
+  --tg-bg-color: #ffffff;
+  --tg-text-color: #000000;
+  --tg-hint-color: #6d6d71;
+  --tg-link-color: #2481cc;
+  --tg-button-color: #2481cc;
+  --tg-button-text-color: #ffffff;
+  --tg-secondary-bg-color: #f4f4f5;
+  --error-color: #c72d2d;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  border: none;
+}
+
+*::-webkit-scrollbar {
+  width: 8px;
+}
+
+*::-webkit-scrollbar-track {
+  background: var(--tg-bg-color);
+}
+
+*::-webkit-scrollbar-thumb {
+  background: var(--tg-secondary-bg-color);
+}
+
+*:focus {
+  outline: 1px solid var(--tg-button-color);
+}
+
+body {
+  margin: 0;
+  background: var(--tg-bg-color);
+  color: var(--tg-text-color);
+  font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+  color: var(--tg-text-color);
+  border: 1px solid var(--tg-hint-color);
+}
+
+button {
+  cursor: pointer;
+  padding: 8px 12px;
+  min-height: 40px;
+  background-color: var(--tg-button-color);
+  color: var(--tg-button-text-color);
+  border: none;
+  transition: background-color 0.2s ease;
+}
+
+button:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+button:hover {
+  background-color: color-mix(in srgb, var(--tg-button-color), black 20%);
+}
+
+a {
+  color: var(--tg-link-color);
+}

@@ -1,0 +1,145 @@
+.card {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 12px;
+  border: 1px solid var(--tg-hint-color);
+  min-height: 0;
+  justify-content: space-between;
+  transition: border-color 0.2s ease;
+}
+
+.card:hover {
+  border-color: var(--tg-button-color);
+}
+
+.clickable {
+  cursor: pointer;
+}
+
+.media {
+  display: flex;
+  justify-content: center;
+}
+
+.image {
+  width: 100%;
+  height: 120px;
+  object-fit: cover;
+  display: block;
+  border: 1px solid var(--tg-hint-color);
+}
+
+.imageEmpty {
+  width: 100%;
+  height: 120px;
+  border: 1px dashed var(--tg-hint-color);
+  background: var(--tg-bg-color);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.imageEmptyIcon {
+  width: 20px;
+  height: 20px;
+}
+
+.content {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  min-width: 0;
+}
+
+.title {
+  margin: 5px 0;
+  font-size: 1rem;
+}
+
+.description {
+  margin: 0;
+  color: var(--tg-hint-color);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-height: 60px;
+}
+
+.footer {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.footerRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  justify-content: flex-end;
+  align-items: center;
+  height: 44px;
+}
+
+.actionButton {
+  width: 100%;
+}
+
+.actionButton svg {
+  width: 20px;
+  height: 20px;
+}
+
+.qtyRow {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 0;
+  width: 100%;
+  border: 1px solid var(--tg-hint-color);
+  overflow: hidden;
+  background: var(--tg-bg-color);
+}
+
+.qtyButton {
+  flex: 0 0 auto;
+  min-width: 44px;
+  min-height: 44px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  border: none;
+  background: var(--tg-secondary-bg-color);
+  color: var(--tg-text-color);
+  cursor: pointer;
+}
+
+.qtyButton:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+.qtyButton:hover {
+  background: color-mix(in srgb, var(--tg-secondary-bg-color), black 20%);
+}
+
+.qtyButton svg {
+  width: 20px;
+  height: 20px;
+}
+
+.qtyValue {
+  flex: 1;
+  min-width: 2rem;
+  text-align: center;
+  font-variant-numeric: tabular-nums;
+  font-weight: 600;
+}

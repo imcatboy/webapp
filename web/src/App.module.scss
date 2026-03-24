@@ -1,0 +1,79 @@
+.shell {
+  margin: 0 auto;
+  max-width: min(960px, 100%);
+  min-height: 100dvh;
+  display: flex;
+  flex-direction: column;
+  padding: clamp(8px, 2vw, 16px);
+  gap: clamp(8px, 2vw, 16px);
+}
+
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  padding-bottom: 8px;
+  background: var(--tg-bg-color);
+  border-bottom: 1px solid var(--tg-hint-color);
+}
+
+.titleRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  min-height: 2rem;
+}
+
+.title {
+  margin: 0;
+  font-size: clamp(1rem, 10vw, 1.5rem);
+  font-weight: 600;
+}
+
+.nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.main {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: clamp(8px, 2vw, 16px);
+  min-height: 0;
+}
+
+.error {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 10px;
+  border: 1px solid var(--error-color);
+}
+
+.buttonWithIcon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  font-size: clamp(0.6rem, 3vw, 1rem);
+}
+
+.buttonWithIcon svg {
+  width: 20px;
+  height: 20px;
+}
+
+@media (max-width: 520px) {
+  .header {
+    flex-direction: column;
+    align-items: center;
+  }
+}

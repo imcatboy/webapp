@@ -1,0 +1,15 @@
+.changelist-form-container {
+    flex-direction: column;
+}
+
+#changelist-form {
+    width: 100%;
+}
+
+#toolbar {
+    flex: none !important;
+}
+
+.filtered {
+    display: flex;
+}

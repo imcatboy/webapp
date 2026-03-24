@@ -1,0 +1,6 @@
+export * from './catalog/CatalogView'
+export * from './catalog/ProductDetailsView'
+export * from './cart/CartView'
+export * from './checkout/CheckoutView'
+export * from './orders/OrdersView'
+export * from './orders/OrderDetailsView'
